@@ -1,0 +1,160 @@
+\documentclass[12pt, a4paper]{article}
+
+% ---------- encoding and fonts ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+
+% ---------- bibliography ----------
+\usepackage[
+backend=biber,
+style=ieee,
+sorting=ynt
+]{biblatex}
+\addbibresource{references.bib}
+
+% ---------- math and theorems ----------
+\usepackage{amsmath,amssymb,amsthm}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{notation}[theorem]{Notation}
+
+% ---------- page layout (optional) ----------
+\usepackage[margin=1in]{geometry}
+
+% ---------- hyperlinks and metadata ----------
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks = true,
+    citecolor  = blue,
+    urlcolor   = blue,
+    linkcolor  = black
+}
+\begin{document}
+
+% ---------- FRONT PAGE ----------
+%
+
+\begin{titlepage}
+	\centering
+	\includegraphics[width=0.5\textwidth]{lund-university-logo.jpg}\par\vspace{1cm}
+	\vspace{0.5cm}
+	\vspace{1.5cm}
+	{\huge\bfseries On the theory of normed complete vector spaces\par}
+	\vspace{2cm}
+	{\Large\itshape Viktor Vallmark \par}
+	{\large\itshape viktor.vallmark.6300@student.lu.se \par}
+	\vspace{0.5cm}
+	{\textsc{Project in MATB33}\par}
+
+	\vfill
+	\vfill
+
+% Bottom of the page
+
+    { \textsc{Lund University, Department of Mathematics}\par}
+	{\large \today\par}
+\end{titlepage}
+
+
+
+% ---------- TABLE OF CONTENTS ----------
+\clearpage
+\tableofcontents
+\clearpage
+
+% ---------- ABSTRACT ----------
+\begin{abstract}
+
+\end{abstract}
+\clearpage
+% ========== MAIN BODY ==========
+
+\section{Introduction}
+\label{sec:intro}
+
+\section{Preliminary Definitions}
+\label{sec:prelim}
+
+\begin{definition}[Normed spaces and Banach spaces]
+A Banach space is vector space that is complete in the sense of Cauchy, equipped with a norm.
+Blueprint:
+\begin{enumerate}
+	\item Define completeness
+	\item Define normed linear spaces and Banach spaces.
+\end{enumerate}
+
+\end{definition}
+
+\begin{proposition}[The absolute convergence criterion]
+
+Let $V$ be a linear space. $V$ is complete iff every absolute convergent series with terms in $V$ is convergent.
+\\
+
+$\sum_{k=1}^{\infty} \lVert v_{k} \rVert < \infty \implies \sum_{k=1}^{\infty} v_{k}$ converges in $V$.
+\\
+Maybe include a proof for this proposition? Can show by using MCT and DCT.
+
+
+
+\end{proposition}
+
+\begin{definition}[The space $L^{1}$ is a normed space]
+Blueprint:
+\begin{enumerate}
+    \item Give definition of $\mathcal{L}^{1}$ Lebesgue stuff with a.e etc.
+    \item Show it is a vector space by comparing to vector space axioms
+    \item Show that it doesn't have a norm, but a semi-norm i.e $\int_{a}^{b} |f| d\mu= \lVert f \rVert_{1}$
+    doesn't satisfy third axiom of norms but does the rest.
+    \item Show that by doing some tricks with equivalence class of $[f]$ then this norm with the equivalence class is an actual norm.
+
+\end{enumerate}
+
+\end{definition}
+
+
+\section{Riemann integrable functions and their incompleteness}
+\label{sec:riemann}
+Proof sketch:
+\begin{enumerate}
+	\item Construct fat cantor set.
+	\item define indicator function on this set.
+	\item construct cauchy seq. that converges to indicator function in $\mathcal{R}[0,1]$.
+	\item Need to show by contradiction that this fails converge in norm in the space $\mathcal{R}[0,1]$ and
+	need to go to "larger" space $L^{1}[0,1]$
+\end{enumerate}
+
+\subsection{The space $\mathcal{R}[a,b]$ with $L^{1}$ norm}
+\subsection{Fat cantor counterexample}
+
+\section{Completeness of $L^{1}$}
+Blueprint:
+\begin{enumerate}
+	\item Prove that $L^{1}$ is complete by applying absolute convergence criterion from preliminaries.
+\end{enumerate}
+
+
+\section{Conclusion}
+Blueprint:
+\begin{enumerate}
+	\item Show how to mitigate the "holes" in $\mathcal{R}$ via Lebesgue integration. Very basic Lebesgue here.
+	\item Show that complete spaces implies that a limit exist inside the space, even though you can't always calculate it explicitly.
+	\item Absolute convergence criterion guarantees that function sequences of integrable functions converges to the integrable function. Implications for
+	Fourier is immediate.
+	\item $L^{1}$ has DCT which makes sure we can do integration under the integral sign for example.
+	\item Banach space gives us reassurance that when taking limits we stay in the same space. Maybe relate it to $\mathbb{R}$ vs. $\mathbb{Q}$ and how
+	taking limits in $\mathbb{Q}$ may result in answers not in $\mathbb{Q}$.
+\end{enumerate}
+
+\end{document}

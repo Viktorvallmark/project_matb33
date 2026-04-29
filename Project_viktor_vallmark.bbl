@@ -1,0 +1,53 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ynt/global//global/global/global}
+    \entry{Cohn2013}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0e18d124f44a7b172b35b12d39c91d04}{%
+           family={Cohn},
+           familyi={C\bibinitperiod},
+           given={Donald\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{fullhash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{fullhashraw}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{bibnamehash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{authorbibnamehash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{authornamehash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{authorfullhash}{0e18d124f44a7b172b35b12d39c91d04}
+      \strng{authorfullhashraw}{0e18d124f44a7b172b35b12d39c91d04}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Measure Theory}
+      \field{year}{2013}
+      \field{pages}{88}
+      \range{pages}{1}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
